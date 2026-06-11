@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Data files (large binary waveforms — keep out of git)
+Waveforms_data/
+*.wfm
+
+# Temp / editor
+*.swp
+*.swo
+.idea/
+.vscode/
